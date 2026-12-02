@@ -7,44 +7,190 @@
     <link rel="stylesheet" href="IPT.css">
 </head>
 <body>
-<header>
-        <nav class="navbar"> Menu 
-            <button> About </button>
-            <button> Date </button>
-        </nav>
+
+<!-- 1. HEADER + NAV -->
+<header class="navbar">
+    <span class="logo">Sumbingtik 2026</span>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-    <h2> What is it? </h2>
-    <p> 
-        <h3>
-            Sumbingtik Festival
-        </h3>
-        The Sumbingtik Festival is an annual cultural, and food festival in Cainta, Rizal, celebrated in late November and culminating on Decemember 1. First held in 2014, the event marks Caints's founding anniversary (Araw ng Cainta) alongside the feasts of Saint Andrew the Apostle (November 30)
-        and Our Lady of Light, the town's patron saint (December 1). 
-    </p>
+<!-- 2. HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <p class="tagline">Cainta, Rizal</p>
+        <h1>12th Sumbingtik Festival</h1>
+        <p>Sama-sama sa Kulturang Cainta</p>
+        <a class="button" href="#schedule">See the Schedule</a>
+    </div>
+</section>
 
-    <h2> Date and Schedule </h2> 
-    <p>
-    </p>
+<main>
+    <!-- 3. ABOUT -->
+    <section id="about" class="about">
+        <div>
+            <h2>What is it?</h2>
+            <h3>Sumbingtik Festival</h3>
+            <p>
+                The Sumbingtik Festival is an annual cultural and food festival in Cainta, Rizal.
+                It is celebrated in late November and culminates on December 1.
+            </p>
+            <p>
+                First held in 2014, the event marks Cainta's founding anniversary (Araw ng Cainta)
+                alongside the feasts of Saint Andrew the Apostle (November 30) and Our Lady of Light,
+                the town's patron saint (December 1).
+            </p>
+            <p>
+                Expect street dancing, concerts, a grand float parade, and plenty of food all
+                throughout the celebration.
+            </p>
+        </div>
+        <img src="Photos/1stCard.jpg" alt="Sumbingtik 2026 festival booth">
+    </section>
 
-    <h2> Highlights </h2>
-    <img src="Photos/FB_IMG_1796104784950.jpg" alt="HighlightPhoto1">
+    <!-- 4. GALLERY -->
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <div class="card">
+                <img src="Photos/Example2.jpg" alt="Festival street booths">
+                <p>Festival Street</p>
+            </div>
+            <div class="card">
+                <img src="Photos/Example5.jpg" alt="Street dancers in costume">
+                <p>Street Dancing</p>
+            </div>
+            <div class="card">
+                <img src="Photos/Example4.jpg" alt="Lighted float at night">
+                <p>Lighted Floats</p>
+            </div>
+            <div class="card">
+                <img src="Photos/Highlight1.jpg" alt="Concert crowd at dusk">
+                <p>Concert Night</p>
+            </div>
+            <div class="card">
+                <img src="Photos/Highlight2.jpg" alt="Decorated float in the street">
+                <p>Decorated Floats</p>
+            </div>
+            <div class="card">
+                <img src="Photos/Highlight3.jpg" alt="Night parade with crowd">
+                <p>Night Parade</p>
+            </div>
+        </div>
+    </section>
 
-<footer class="footer">
-    <h3> Contact us:</h3>
-    <p>Email: delacruzjuan@email.com</p>
-    <p>Landline: (02) 1234 4321</p>
-    <p>Number: 0912 3456 7890</p>
+    <!-- 5. TABLE -->
+    <section id="schedule">
+        <h2>Date and Schedule</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Event</th>
+                        <th>Venue</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="date" rowspan="2">Nov 21<br>Sat</td>
+                        <td>One Cainta Color Run</td><td>Municipal Grounds</td><td>6 AM</td>
+                    </tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
 
+                    <tr>
+                        <td class="date" rowspan="3">Nov 22<br>Sun</td>
+                        <td>Biker's Fun Ride</td><td>Municipal Grounds</td><td>6 AM</td>
+                    </tr>
+                    <tr><td>Sumbingtik Moto Expo</td><td>Municipal Grounds</td><td>10 AM</td></tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
 
+                    <tr>
+                        <td class="date" rowspan="5">Nov 23<br>Mon</td>
+                        <td>Sumbingsangkap Culinary Cup Day 1</td><td>Roosevelt</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>Sumbingtik House Decor Opening</td><td>Brgy. Sto. Niño</td><td>4 PM</td></tr>
+                    <tr><td>Bulwagang Cainta Inaugural</td><td>Convention Center</td><td>6 PM</td></tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Serenata</td><td>Brgy. Sto. Niño</td><td>8 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="4">Nov 24<br>Tue</td>
+                        <td>Sumbingsangkap Culinary Cup Day 2</td><td>Roosevelt</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>SumbingKids</td><td>Municipal Grounds</td><td>8 AM</td></tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>DepEd Night</td><td>Cainta Auditorium</td><td>6 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="4">Nov 25<br>Wed</td>
+                        <td>Sumbingsangkap Culinary Cup Day 3</td><td>Roosevelt</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>LGU Day</td><td>Municipal Grounds</td><td>8 AM</td></tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Miss Gay Queen Cainta 2026</td><td>Municipal Grounds</td><td>6 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="3">Nov 26<br>Thu</td>
+                        <td>Sumbingsangkap Culinary Cup Finals</td><td>Cainta Auditorium</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Hataw Caindakan Dance Contest</td><td>Municipal Grounds</td><td>8 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="4">Nov 27<br>Fri</td>
+                        <td>SumbingThink Quiz Bee</td><td>Cainta Auditorium</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>Sumbingtik House Decor Awarding</td><td>Brgy. Sto. Niño</td><td>5 PM</td></tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Gabi ng Kundiman</td><td>—</td><td>6 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="3">Nov 28<br>Sat</td>
+                        <td>Caindakan sa Kalsada Streetdance (Elementary)</td><td>One Arena</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Sumbingtik Music Fest</td><td>Municipal Grounds</td><td>6 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="3">Nov 29<br>Sun</td>
+                        <td>Caindakan sa Kalsada Streetdance (Open Division)</td><td>One Arena</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Rave and Foam Party</td><td>Municipal Grounds</td><td>8 PM</td></tr>
+
+                    <tr>
+                        <td class="date" rowspan="4">Nov 30<br>Mon</td>
+                        <td>163rd Bonifacio Day Wreath Laying</td><td>Municipal Grounds</td><td>8 AM</td>
+                    </tr>
+                    <tr><td>Grand Float Parade</td><td>Felix Ave / Municipal Grounds</td><td>4 PM</td></tr>
+                    <tr><td>Pondahan sa Munisipyo</td><td>Justice Hall</td><td>6 PM</td></tr>
+                    <tr><td>Sumbingtik Grand Float Parade Awarding</td><td>Municipal Grounds</td><td>8 PM</td></tr>
+
+                    <tr>
+                        <td class="date">Dec 1<br>Tue</td>
+                        <td>Zumba Marathon</td><td>Municipal Grounds</td><td>6 AM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<!-- 6. FOOTER -->
+<footer class="footer" id="contact">
+    <h3>Contact us:</h3>
+    <p>Municipal Tourism, Culture and Arts Office (MTCAO), Cainta, Rizal</p>
+    <p>Email: tourism@cainta.gov.ph</p>
+    <p>Landline: (02) 8696-2584</p>
+    <p>Address: 73 A. Bonifacio Ave., Brgy. Sto. Domingo, Cainta, Rizal 1900</p>
+    <p class="copyright">&copy; 2026 Sumbingtik Festival, Cainta, Rizal. All rights reserved.</p>
 </footer>
-
-
-
-
-
-
-
 
 </body>
 </html>
